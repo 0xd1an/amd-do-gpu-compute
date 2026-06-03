@@ -1,0 +1,7 @@
+*.log
+*.swp
+.*.swp
+__pycache__/
+*.pyc
+.env
+*.tar.gz
